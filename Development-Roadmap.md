@@ -1,5 +1,3 @@
-# Development Roadmap
-
 ### v0.12.0
     - Switch to using ncurses (Mac) & PDcurses (Windows) for display, try to statically-link
     - Display improvements:
