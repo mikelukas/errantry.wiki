@@ -1,5 +1,5 @@
 ### v0.12.0
-    - Switch to using ncurses (Mac) & PDcurses (Windows) for display, try to statically-link
+    - Switch to using ncurses (Mac) & PDcurses (Windows) for GUI (dynamically linked)
     - Display improvements:
         - clear console every move so it looks like map is refreshing rather than being left in scrollback
     - Control improvements - use arrow keys to move instead of entering coordinates
